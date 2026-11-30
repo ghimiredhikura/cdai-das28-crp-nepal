@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "Please cite the associated article and the version-specific Zenodo DOI for the GitHub release you used."
+title: "Reproducibility package for CDAI and DAS28-CRP agreement in rheumatoid arthritis"
+type: software
+version: "1.0.0"
+repository-code: "https://github.com/ghimiredhikura/cdai-das28-crp-nepal"
+authors:
+  - family-names: Ghimire
+    given-names: Santosh
+  - family-names: Paudyal
+    given-names: Buddhi
+  - family-names: Ghimire
+    given-names: Deepak
+  - family-names: Sharma
+    given-names: Lucky
+  - family-names: "B. K."
+    given-names: Kanshiram
+  - family-names: Samad
+    given-names: "Md Abdus"
+  - family-names: Hosen
+    given-names: "A. S. M. Sanwar"
+preferred-citation:
+  type: article
+  title: "CDAI and DAS28-CRP agreement in rheumatoid arthritis: a tertiary-care cross-sectional study with exploratory machine learning"
+  journal: Scientific Reports
+  year: 2026
+  doi: 10.1038/s41598-026-79823-1
+  authors:
+    - family-names: Ghimire
+      given-names: Santosh
+    - family-names: Paudyal
+      given-names: Buddhi
+    - family-names: Ghimire
+      given-names: Deepak
+    - family-names: Sharma
+      given-names: Lucky
+    - family-names: "B. K."
+      given-names: Kanshiram
+    - family-names: Samad
+      given-names: "Md Abdus"
+    - family-names: Hosen
+      given-names: "A. S. M. Sanwar"
