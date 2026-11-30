@@ -1,4 +1,4 @@
-# CDAI and DAS28-CRP reproducibility package
+# CDAI and DAS28-CRP agreement in rheumatoid arthritis
 
 > **Scientific Reports** · Open access · Published 20 November 2026
 >
