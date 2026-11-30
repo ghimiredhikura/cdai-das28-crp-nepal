@@ -9,3 +9,5 @@
 - `DAS28_CRP` is the full-precision score from the final revision and the outcome used by the models.
 
 The analysis code computes CDAI as the sum of TJC, SJC, PGA and EGA. The original DAS28-CRP calculation uses TJC, SJC, GH and CRP.
+
+The dataset is licensed under [CC BY 4.0](LICENSE.md).

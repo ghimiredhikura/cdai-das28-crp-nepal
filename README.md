@@ -54,3 +54,8 @@ The workflow writes these outputs under `results/`.
 ## Citation
 
 Cite Ghimire et al. (2026) for the study. Cite the Zenodo version DOI **10.5281/zenodo.24673852** for the code and dataset in `v1.0.0`. [Scientific Reports article](https://doi.org/10.1038/s41598-026-79823-1) · [Zenodo archive](https://doi.org/10.5281/zenodo.24673852) · [GitHub release](https://github.com/ghimiredhikura/cdai-das28-crp-nepal/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
+
+## Licenses
+
+- The analysis code in `scripts/` is licensed under the [MIT License](LICENSE).
+- The de-identified dataset in `data/analysis_dataset.csv` is licensed under [CC BY 4.0](data/LICENSE.md).

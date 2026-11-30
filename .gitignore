@@ -4,6 +4,7 @@ __pycache__/
 /results/
 /data/*
 !/data/README.md
+!/data/LICENSE.md
 !/data/analysis_dataset.csv
 *.xlsx
 *.xls
