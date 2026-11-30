@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite the associated article and the Zenodo DOI for v1.0.0 of the code and dataset."
-title: "Reproducibility package for CDAI and DAS28-CRP agreement in rheumatoid arthritis"
+title: "CDAI and DAS28-CRP agreement in rheumatoid arthritis: a tertiary-care cross-sectional study with exploratory machine learning"
 type: software
 version: "1.0.0"
 doi: "10.5281/zenodo.24673852"
