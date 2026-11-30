@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: "Please cite the associated article and the version-specific Zenodo DOI for the GitHub release you used."
+message: "Please cite the associated article and the Zenodo DOI for v1.0.0 of the code and dataset."
 title: "Reproducibility package for CDAI and DAS28-CRP agreement in rheumatoid arthritis"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.24673852"
 repository-code: "https://github.com/ghimiredhikura/cdai-das28-crp-nepal"
 authors:
   - family-names: Ghimire

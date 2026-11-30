@@ -53,4 +53,4 @@ The workflow writes these outputs under `results/`.
 
 ## Citation
 
-Cite Ghimire et al. (2026) for the study. For the code and dataset, cite the version-specific Zenodo DOI linked from the GitHub release you used. [Scientific Reports article](https://doi.org/10.1038/s41598-026-79823-1) · [GitHub releases](https://github.com/ghimiredhikura/cdai-das28-crp-nepal/releases) · [Citation metadata](CITATION.cff)
+Cite Ghimire et al. (2026) for the study. Cite the Zenodo version DOI **10.5281/zenodo.24673852** for the code and dataset in `v1.0.0`. [Scientific Reports article](https://doi.org/10.1038/s41598-026-79823-1) · [Zenodo archive](https://doi.org/10.5281/zenodo.24673852) · [GitHub release](https://github.com/ghimiredhikura/cdai-das28-crp-nepal/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
